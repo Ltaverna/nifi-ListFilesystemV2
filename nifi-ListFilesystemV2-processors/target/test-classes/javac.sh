@@ -1,0 +1,1 @@
+/bin/sh -c cd /home/novakorp/Documentos/Proyectos/Telefonica/processors/listFileSystemV2/nifi-ListFilesystemV2-processors && /usr/lib/jvm/java-8-openjdk-amd64/jre/../bin/javac @/home/novakorp/Documentos/Proyectos/Telefonica/processors/listFileSystemV2/nifi-ListFilesystemV2-processors/target/test-classes/org.codehaus.plexus.compiler.javac.JavacCompiler8679050469079067377arguments

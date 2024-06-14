@@ -1,0 +1,7 @@
+#surefire_0
+#Fri Jun 14 02:47:08 ART 2024
+java.awt.headless=true
+user.dir=/home/novakorp/Documentos/Proyectos/Telefonica/processors/listFileSystemV2/nifi-ListFilesystemV2-processors
+localRepository=/home/novakorp/.m2/repository
+basedir=/home/novakorp/Documentos/Proyectos/Telefonica/processors/listFileSystemV2/nifi-ListFilesystemV2-processors
+enforcer.skip=true
